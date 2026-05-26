@@ -1,0 +1,2 @@
+# Just_Keyboard_KaigyoLF
+乾電池とOLEDだけでキーボード入力出力
